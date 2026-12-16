@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Revolut · Common Ground">
+  <meta name="description" content="An interactive mobile Revolut app concept with Common Ground integrated into Group Bills. Independent course prototype.">
+  <title>Revolut — Common Ground</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='black'/%3E%3Ctext x='16' y='48' font-family='Arial' font-size='48' font-weight='bold' fill='white'%3ER%3C/text%3E%3C/svg%3E">
+  <style>__STYLES__</style>
+</head>
+<body>
+  <div class="desktop-brand" aria-hidden="true"><span class="wordmark">Revolut</span><span class="desktop-divider"></span><span>Product concept</span></div>
+  <div class="prototype-stage">
+    <div class="device" id="device">
+      <div class="device-button volume-one"></div><div class="device-button volume-two"></div><div class="device-button power"></div>
+      <div class="phone" id="phone">
+        <div class="home-gradient" aria-hidden="true"></div>
+        <div class="status-bar" aria-hidden="true"><span>9:41</span><span class="island"></span><span class="status-symbols"><svg width="17" height="12" viewBox="0 0 17 12" fill="currentColor"><rect y="8" width="3" height="4" rx=".7"/><rect x="4.5" y="5.5" width="3" height="6.5" rx=".7"/><rect x="9" y="3" width="3" height="9" rx=".7"/><rect x="13.5" width="3" height="12" rx=".7"/></svg><svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M1 3.5a11 11 0 0 1 14 0M3.5 6.5a7 7 0 0 1 9 0M6 9a3 3 0 0 1 4 0"/><circle cx="8" cy="11" r=".6" fill="currentColor" stroke="none"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="currentColor"><rect x=".5" y=".5" width="21" height="11" rx="3" fill="none" stroke="currentColor" opacity=".5"/><rect x="2.5" y="2.5" width="17" height="7" rx="1"/><path d="M23 4v4a2 2 0 0 0 0-4Z" opacity=".5"/></svg></span></div>
+        <main id="screen" class="screen" tabindex="-1" aria-label="Revolut mobile app"></main>
+        <div class="screen-footer" id="screen-footer" hidden></div>
+        <nav class="bottom-nav" id="bottom-nav" aria-label="App navigation"></nav>
+        <div class="home-indicator" aria-hidden="true"><i></i></div>
+        <div class="toast" id="toast" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+    <aside class="prototype-panel" aria-label="Prototype controls">
+      <p class="panel-eyebrow">A FEATURE, INSIDE REVOLUT</p>
+      <h1>Common<br>Ground.</h1>
+      <p class="panel-intro">Same friends.<br>A plan everyone can say yes to.</p>
+      <div class="journey-nav" id="journey-nav"><button data-action="go" data-route="home" class="active"><span>01</span>Revolut Home<svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button><button data-action="go-groups"><span>02</span>Payments & groups<svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button><button data-action="go" data-route="group"><span>03</span>Common Ground<svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button><button data-action="example"><span>04</span>Try the agreed plan<svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button></div>
+      <div class="panel-divider"></div>
+      <label class="panel-label" for="demo-person">PREVIEW AS</label><select id="demo-person" aria-label="Switch demo participant"></select>
+      <div class="panel-actions"><button data-action="deadline" id="desktop-deadline">Jump to deadline ↗</button><button data-action="reset">Reset demo</button></div>
+      <p class="panel-note">Interactive mobile prototype.<br>Sample accounts. Simulated payments.<br><button data-action="about">About this concept ↗</button></p>
+    </aside>
+  </div>
+  <div class="desktop-caption">DESIGNED FOR YOUR PHONE <span>·</span> Independent course concept <span>·</span> Madrid, Spain</div>
+  <dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+  <script>const ASSETS=__ASSETS__;</script>
+  <script id="app-script">__SCRIPT__</script>
+</body>
+</html>
